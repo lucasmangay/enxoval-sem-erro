@@ -17,6 +17,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (13.228 avaliações)
     link: https://meli.la/18D8CA2
+    imagem: https://http2.mlstatic.com/D_NQ_NP_963506-MLA99547392476_122025-O.webp
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: 7,3 kg
@@ -29,6 +30,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (1.494 avaliações)
     link: https://meli.la/2MNtBYk
+    imagem: https://http2.mlstatic.com/D_NQ_NP_686748-MLA95686819516_102025-O.webp
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: não informado no anúncio
@@ -41,6 +43,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (11.009 avaliações)
     link: https://meli.la/2zrgmmN
+    imagem: https://http2.mlstatic.com/D_NQ_NP_687710-MLA99456623672_112025-O.webp
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: 8,5 kg
@@ -53,6 +56,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (612 avaliações)
     link: https://meli.la/2FC8RYr
+    imagem: https://http2.mlstatic.com/D_NQ_NP_767795-MLA98473784699_112025-O.webp
     specs:
       Aguenta até: 22 kg
       Peso do carrinho: não informado no anúncio
@@ -65,6 +69,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (421 avaliações)
     link: https://meli.la/2MGBYAL
+    imagem: https://http2.mlstatic.com/D_NQ_NP_642821-MLA100025575483_122025-O.webp
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: 7,9 kg

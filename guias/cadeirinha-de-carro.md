@@ -12,6 +12,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (12.717 avaliações)
     link: https://meli.la/15G7L3Q
+    imagem: https://http2.mlstatic.com/D_NQ_NP_928226-MLA99462528060_112025-O.webp
     specs:
       Peso da criança: 0 a 36 kg
       Grupos: 0+, I, II e III
@@ -24,6 +25,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (2.854 avaliações)
     link: https://meli.la/2LUdfHY
+    imagem: https://http2.mlstatic.com/D_NQ_NP_836450-MLA100062682691_122025-O.webp
     specs:
       Peso da criança: até 36 kg (o anúncio não informa o mínimo)
       Grupos: o anúncio informa só 0+
@@ -36,6 +38,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (3.818 avaliações)
     link: https://meli.la/172w6Eh
+    imagem: https://http2.mlstatic.com/D_NQ_NP_667732-MLB119174022504_112026-O.webp
     specs:
       Peso da criança: 0 a 36 kg
       Grupos: 0+, I, II e III
@@ -48,6 +51,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (22.516 avaliações)
     link: https://meli.la/1bH5dEQ
+    imagem: https://http2.mlstatic.com/D_NQ_NP_775903-MLA120004336644_112026-O.webp
     specs:
       Peso da criança: 9 a 36 kg
       Grupos: I, II e III
@@ -60,6 +64,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (5.279 avaliações)
     link: https://meli.la/1BDVo16
+    imagem: https://http2.mlstatic.com/D_NQ_NP_862301-MLA99454009078_112025-O.webp
     specs:
       Peso da criança: 15 a 36 kg
       Grupos: II e III

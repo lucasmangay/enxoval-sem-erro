@@ -13,6 +13,7 @@ Cada guia junta, num lugar só, informações que estão espalhadas:
 - **Especificações:** faixa de peso e idade, medidas, tipo de fixação, reclinação e outros dados publicados pelo fabricante ou no anúncio.
 - **Preço:** o menor valor que aparecia no anúncio no dia da consulta (às vezes é o preço no Pix). A data está ao lado de cada preço.
 - **Registro no Inmetro:** o número que o próprio anúncio informa.
+- **Fotos:** a imagem principal do anúncio do produto no Mercado Livre.
 - **Avaliações:** a nota média e o número de avaliações de quem comprou, como aparecem no anúncio.
 
 Cada guia termina com a lista das fontes usadas.

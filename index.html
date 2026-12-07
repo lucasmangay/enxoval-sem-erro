@@ -21,6 +21,7 @@ description: Guias que comparam cadeirinhas, carrinhos e bebês conforto com reg
     </div>
     <div class="amostra" aria-hidden="true">
       <div class="produto">
+        {% if ex.imagem %}<div class="foto"><img src="{{ ex.imagem }}" alt="" width="400" height="400"></div>{% endif %}
         <div class="produto-topo"><span class="num">1</span><span class="selo">{{ ex.melhor_para }}</span></div>
         <h3>{{ ex.nome }}</h3>
         <dl class="specs">{% for s in ex.specs %}<div><dt>{{ s[0] }}</dt><dd>{{ s[1] }}</dd></div>{% endfor %}</dl>

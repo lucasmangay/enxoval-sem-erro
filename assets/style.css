@@ -144,3 +144,6 @@ h3 { font-size: 1.25rem; margin: 1.6em 0 .4em; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 .tabela td { min-width: 8.5rem; }
 @media (max-width: 860px) { .amostra { display: none; } }
+.linha-produto { display: flex; align-items: center; gap: 10px; }
+.linha-produto img { flex: none; width: 44px; height: 44px; object-fit: contain; background: #fff; border: 1px solid var(--linha); border-radius: 8px; padding: 2px; }
+.amostra .foto { max-width: 150px; margin: 0 auto 14px; }

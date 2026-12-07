@@ -17,6 +17,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (7.345 avaliações)
     link: https://meli.la/1HeRkDc
+    imagem: https://http2.mlstatic.com/D_NQ_NP_656773-MLA111501698323_052026-O.webp
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 2,2 kg
@@ -29,6 +30,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (6.659 avaliações)
     link: https://meli.la/1CAbqL6
+    imagem: https://http2.mlstatic.com/D_NQ_NP_901622-MLA94803922062_102025-O.webp
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 2,5 kg
@@ -41,6 +43,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (2.750 avaliações)
     link: https://meli.la/2m8Y1u9
+    imagem: https://http2.mlstatic.com/D_NQ_NP_677934-MLA99946864087_112025-O.webp
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 2,7 kg
@@ -53,6 +56,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (4.669 avaliações)
     link: https://meli.la/161Lqg9
+    imagem: https://http2.mlstatic.com/D_NQ_NP_659244-MLA121195204513_112026-O.webp
     specs:
       Peso da criança: 5 a 13 kg
       Peso do bebê conforto: não informado no anúncio
@@ -65,6 +69,7 @@ produtos:
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (36 avaliações)
     link: https://meli.la/2k1Q256
+    imagem: https://http2.mlstatic.com/D_NQ_NP_756003-MLA117665948123_092026-O.webp
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 3,2 kg (informado no anúncio)
