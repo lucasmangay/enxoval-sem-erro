@@ -14,7 +14,7 @@ produtos:
     preco: R$ 378,20
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (13.228 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB22508964
+    link: https://meli.la/18D8CA2
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: 7,3 kg
@@ -26,7 +26,7 @@ produtos:
     preco: R$ 378,31
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (1.494 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB38193987
+    link: https://meli.la/2MNtBYk
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: não informado no anúncio
@@ -38,7 +38,7 @@ produtos:
     preco: R$ 764,74
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (11.009 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB22974681
+    link: https://meli.la/2zrgmmN
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: 8,5 kg
@@ -50,7 +50,7 @@ produtos:
     preco: R$ 699,90
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (612 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB62213727
+    link: https://meli.la/2FC8RYr
     specs:
       Aguenta até: 22 kg
       Peso do carrinho: não informado no anúncio
@@ -62,7 +62,7 @@ produtos:
     preco: R$ 949,05
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (421 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB44408859
+    link: https://meli.la/2MGBYAL
     specs:
       Aguenta até: 15 kg
       Peso do carrinho: 7,9 kg

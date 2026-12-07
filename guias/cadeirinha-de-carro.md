@@ -9,7 +9,7 @@ produtos:
     preco: R$ 533,40
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (12.717 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB19970137
+    link: https://meli.la/15G7L3Q
     specs:
       Peso da criança: 0 a 36 kg
       Grupos: 0+, I, II e III
@@ -21,7 +21,7 @@ produtos:
     preco: R$ 692,29
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (2.854 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB26070781
+    link: https://meli.la/2LUdfHY
     specs:
       Peso da criança: até 36 kg (o anúncio não informa o mínimo)
       Grupos: o anúncio informa só 0+
@@ -33,7 +33,7 @@ produtos:
     preco: R$ 827,45
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (3.818 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB26415897
+    link: https://meli.la/172w6Eh
     specs:
       Peso da criança: 0 a 36 kg
       Grupos: 0+, I, II e III
@@ -45,7 +45,7 @@ produtos:
     preco: R$ 305,55
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (22.516 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB19885359
+    link: https://meli.la/1bH5dEQ
     specs:
       Peso da criança: 9 a 36 kg
       Grupos: I, II e III
@@ -57,7 +57,7 @@ produtos:
     preco: R$ 301,15
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (5.279 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB16040831
+    link: https://meli.la/1BDVo16
     specs:
       Peso da criança: 15 a 36 kg
       Grupos: II e III

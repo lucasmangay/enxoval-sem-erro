@@ -14,7 +14,7 @@ produtos:
     preco: R$ 335,38
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (7.345 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB22953629
+    link: https://meli.la/1HeRkDc
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 2,2 kg
@@ -26,7 +26,7 @@ produtos:
     preco: R$ 309,60
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (6.659 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB24069576
+    link: https://meli.la/1CAbqL6
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 2,5 kg
@@ -38,7 +38,7 @@ produtos:
     preco: R$ 335,52
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (2.750 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB32073190
+    link: https://meli.la/2m8Y1u9
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 2,7 kg
@@ -50,7 +50,7 @@ produtos:
     preco: R$ 284,90
     consultado: 2026-12-07
     avaliacao: 4,8 de 5 (4.669 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB37883472
+    link: https://meli.la/161Lqg9
     specs:
       Peso da criança: 5 a 13 kg
       Peso do bebê conforto: não informado no anúncio
@@ -62,7 +62,7 @@ produtos:
     preco: R$ 1.199,00
     consultado: 2026-12-07
     avaliacao: 4,9 de 5 (36 avaliações)
-    link: https://www.mercadolivre.com.br/p/MLB44277933
+    link: https://meli.la/2k1Q256
     specs:
       Peso da criança: 0 a 13 kg
       Peso do bebê conforto: 3,2 kg (informado no anúncio)
