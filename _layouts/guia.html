@@ -15,7 +15,7 @@ layout: default
 <table>
 <thead><tr><th>Produto</th><th>Preço</th>{% for c in colunas %}<th>{{ c[0] }}</th>{% endfor %}</tr></thead>
 <tbody>
-{% for p in page.produtos %}<tr><td><a href="#p{{ forloop.index }}">{{ p.nome }}</a></td><td>{{ p.preco }}</td>{% for c in colunas %}<td>{{ p.specs[c[0]] }}</td>{% endfor %}</tr>
+{% for p in page.produtos %}<tr><td><a href="#p{{ forloop.index }}">{{ p.nome }}</a></td><td>{{ p.preco }}</td>{% for c in colunas %}{% assign k = c[0] %}<td>{{ p.specs[k] }}</td>{% endfor %}</tr>
 {% endfor %}</tbody>
 </table>
 </div>
