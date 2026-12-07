@@ -1,35 +1,49 @@
 ---
 layout: default
 ---
+<div class="wrap">
 <article class="guia">
+<nav class="trilha" aria-label="Você está em"><a href="{{ '/' | relative_url }}">Início</a> <span aria-hidden="true">›</span> <a href="{{ '/#guias' | relative_url }}">Guias</a></nav>
 <h1>{{ page.title }}</h1>
-<p class="meta">Atualizado em {{ page.atualizado | date: "%d/%m/%Y" }}</p>
+<p class="meta">Atualizado em {{ page.atualizado | date: "%d/%m/%Y" }} · {{ page.produtos.size }} modelos comparados · <a href="{{ '/como-comparamos/' | relative_url }}">Como comparamos</a></p>
 <p class="aviso">Os links de compra deste guia pagam uma comissão ao site, sem custo extra para você. Não manuseamos os produtos: a comparação usa especificações do fabricante, certificação do Inmetro, preços e avaliações de compradores.</p>
 
-{% if page.resumo %}<h2>Resumo rápido</h2>
-{{ page.resumo | markdownify }}{% endif %}
-<p class="meta">Preço: o menor valor que aparecia no anúncio no dia da consulta (às vezes é o preço no Pix).</p>
+{% if page.resumo %}<section class="resumo">
+<h2>Resumo rápido</h2>
+{{ page.resumo | markdownify }}
+</section>{% endif %}
 
+<h2>Comparação lado a lado</h2>
+<p class="nota-preco">Preço: o menor valor que aparecia no anúncio no dia da consulta (às vezes é o preço no Pix). Role a tabela para o lado para ver todas as colunas.</p>
 {% assign colunas = page.produtos[0].specs %}
-<div class="tabela">
+<div class="tabela" role="region" aria-label="Tabela de comparação" tabindex="0">
 <table>
-<thead><tr><th>Produto</th><th>Preço</th>{% for c in colunas %}<th>{{ c[0] }}</th>{% endfor %}</tr></thead>
+<thead><tr><th scope="col">Produto</th><th scope="col">Preço</th>{% for c in colunas %}<th scope="col">{{ c[0] }}</th>{% endfor %}</tr></thead>
 <tbody>
-{% for p in page.produtos %}<tr><td><a href="#p{{ forloop.index }}">{{ p.nome }}</a></td><td>{{ p.preco }}</td>{% for c in colunas %}{% assign k = c[0] %}<td>{{ p.specs[k] }}</td>{% endfor %}</tr>
+{% for p in page.produtos %}<tr><th scope="row"><a href="#p{{ forloop.index }}">{{ p.nome }}</a></th><td class="preco-cel">{{ p.preco }}</td>{% for c in colunas %}{% assign k = c[0] %}<td>{{ p.specs[k] }}</td>{% endfor %}</tr>
 {% endfor %}</tbody>
 </table>
 </div>
 
-{% for p in page.produtos %}
-<section class="produto" id="p{{ forloop.index }}">
-  <p class="selo">{{ p.melhor_para }}</p>
-  <h2>{{ p.nome }}</h2>
-  <ul>{% for s in p.specs %}<li><strong>{{ s[0] }}:</strong> {{ s[1] }}</li>{% endfor %}</ul>
-  {% if p.avaliacao %}<p class="nota">Avaliação dos compradores: {{ p.avaliacao }}</p>{% endif %}
-  <p class="preco">{{ p.preco }} <small>preço consultado em {{ p.consultado | date: "%d/%m/%Y" }}</small></p>
-  {% if p.link %}<a class="comprar" href="{{ p.link }}" rel="sponsored nofollow noopener" target="_blank">Ver no Mercado Livre</a>{% endif %}
+<h2>Os {{ page.produtos.size }} modelos</h2>
+<div class="produtos">
+{% for p in page.produtos %}{% assign nota = p.avaliacao | slice: 0, 3 | replace: ",", "." %}
+<section class="produto{% if p.imagem %} com-foto{% endif %}" id="p{{ forloop.index }}">
+  {% if p.imagem %}<div class="foto"><img src="{{ p.imagem }}" alt="{{ p.nome }}" width="400" height="400" loading="lazy"></div>{% endif %}
+  <div class="produto-topo"><span class="num">{{ forloop.index }}</span><span class="selo">{{ p.melhor_para }}</span></div>
+  <h3>{{ p.nome }}</h3>
+  <dl class="specs">{% for s in p.specs %}<div><dt>{{ s[0] }}</dt><dd>{{ s[1] }}</dd></div>{% endfor %}</dl>
+  {% if p.avaliacao %}<p class="avaliacao"><span class="estrelas" style="--n:{{ nota }}" aria-hidden="true"></span>Compradores: {{ p.avaliacao }}</p>{% endif %}
+  <div class="produto-pe">
+    <div><p class="preco">{{ p.preco }}</p><p class="data">preço consultado em {{ p.consultado | date: "%d/%m/%Y" }}</p></div>
+    {% if p.link %}<a class="comprar" href="{{ p.link }}" rel="sponsored nofollow noopener" target="_blank">Ver no Mercado Livre <span aria-hidden="true">→</span></a>{% endif %}
+  </div>
 </section>
 {% endfor %}
+</div>
 
+<div class="corpo">
 {{ content }}
+</div>
 </article>
+</div>

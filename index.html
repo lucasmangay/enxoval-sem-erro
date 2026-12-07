@@ -1,0 +1,55 @@
+---
+layout: default
+title: Enxoval Sem Erro
+description: Guias que comparam cadeirinhas, carrinhos e bebês conforto com registro no Inmetro, faixa de peso, preço e avaliação de compradores.
+---
+{% assign guias = site.pages | where_exp: "p", "p.url contains '/guias/'" | sort: "ordem" %}
+{% assign total = 0 %}{% for g in guias %}{% assign total = total | plus: g.produtos.size %}{% endfor %}
+{% assign ultima = guias | map: "atualizado" | sort | last %}
+{% assign ex = guias.first.produtos.first %}{% assign nota = ex.avaliacao | slice: 0, 3 | replace: ",", "." %}
+<section class="abertura">
+  <div class="wrap abertura-in">
+    <div>
+      <h1>Compare cadeirinha, carrinho e bebê conforto antes de comprar</h1>
+      <p class="sub">Guias para quem quer acertar na primeira compra do enxoval. Cada um põe 5 modelos lado a lado, com registro no Inmetro, faixa de peso, preço e a nota de quem comprou.</p>
+      <ul class="fatos">
+        <li>{{ total }} modelos comparados</li>
+        <li>Registro no Inmetro em todos</li>
+        <li>Preços conferidos em {{ ultima | date: "%d/%m/%Y" }}</li>
+      </ul>
+      <a class="botao" href="#guias">Ver os guias <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="amostra" aria-hidden="true">
+      <div class="produto">
+        <div class="produto-topo"><span class="num">1</span><span class="selo">{{ ex.melhor_para }}</span></div>
+        <h3>{{ ex.nome }}</h3>
+        <dl class="specs">{% for s in ex.specs %}<div><dt>{{ s[0] }}</dt><dd>{{ s[1] }}</dd></div>{% endfor %}</dl>
+        <p class="avaliacao"><span class="estrelas" style="--n:{{ nota }}"></span>Compradores: {{ ex.avaliacao }}</p>
+        <div class="produto-pe"><div><p class="preco">{{ ex.preco }}</p><p class="data">preço consultado em {{ ex.consultado | date: "%d/%m/%Y" }}</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap secao" id="guias">
+  <h2>Escolha o guia</h2>
+  <ul class="guias">
+    {% for g in guias %}<li class="guia-card"><a href="{{ g.url | relative_url }}">
+      <span class="icone">{% include icone-{{ g.icone }}.svg %}</span>
+      <h3>{{ g.curto }}</h3>
+      <p>{{ g.description }}</p>
+      <span class="ler">Ler o guia <span aria-hidden="true">→</span></span>
+    </a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap secao">
+  <h2>Como os guias são feitos</h2>
+  <ol class="metodo">
+    <li><h3>Fonte oficial</h3><p>Grupos de peso e regras vêm do Inmetro e do Contran, com link para cada fonte.</p></li>
+    <li><h3>Registro conferido</h3><p>Todo modelo da lista mostra o número de registro no Inmetro informado no anúncio.</p></li>
+    <li><h3>Preço com data</h3><p>Cada preço mostra o dia da consulta, para você saber se ainda vale.</p></li>
+  </ol>
+  <p><a href="{{ '/como-comparamos/' | relative_url }}">Como comparamos e como o site ganha dinheiro</a></p>
+</section>

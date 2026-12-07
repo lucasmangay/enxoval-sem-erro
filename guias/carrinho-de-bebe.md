@@ -2,6 +2,8 @@
 title: "Carrinho de bebê: como escolher e 5 modelos comparados"
 description: "Peso do carrinho, até quantos quilos aguenta, reclinação, travel system e registro no Inmetro. Cinco carrinhos de bebê comparados lado a lado."
 ordem: 2
+icone: carrinho
+curto: Carrinho de bebê
 atualizado: 2026-12-07
 resumo: |
   - **Gastar pouco:** Cosco Kids Toffy e Maxi Baby Allday custam quase o mesmo. O Toffy informa o peso (7,3 kg) e tem 3 posições de reclinação. O Allday informa uso desde 0 meses.

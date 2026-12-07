@@ -2,6 +2,8 @@
 title: "Bebê conforto: como escolher e 5 modelos comparados"
 description: "Até quantos quilos, peso para carregar, base, encaixe no carrinho e registro no Inmetro. Cinco bebês conforto comparados lado a lado."
 ordem: 3
+icone: conforto
+curto: Bebê conforto
 atualizado: 2026-12-07
 resumo: |
   - **Mais leve para carregar:** Galzerano Grid, com 2,2 kg segundo o anúncio.

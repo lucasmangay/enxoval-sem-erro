@@ -2,6 +2,8 @@
 title: "Cadeirinha de carro: como escolher e 5 modelos comparados"
 description: "Grupo de peso, ISOFIX, selo do Inmetro e o que a lei exige. Cinco cadeirinhas de carro comparadas lado a lado, com preço e avaliação de compradores."
 ordem: 1
+icone: cadeirinha
+curto: Cadeirinha de carro
 atualizado: 2026-12-07
 produtos:
   - nome: Cosco Kids Progress

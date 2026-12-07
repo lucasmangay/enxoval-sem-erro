@@ -4,19 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
-  <a class="marca" href="{{ '/' | relative_url }}">Enxoval Sem Erro</a>
-  <a href="{{ '/como-comparamos/' | relative_url }}">Como comparamos</a>
+  <div class="wrap topo-in">
+    <a class="marca" href="{{ '/' | relative_url }}">{% include logo.svg %}<span>Enxoval <b>Sem Erro</b></span></a>
+    <nav class="menu" aria-label="Principal">
+      <a class="so-largo" href="{{ '/guias/cadeirinha-de-carro/' | relative_url }}">Cadeirinhas</a>
+      <a class="so-largo" href="{{ '/guias/carrinho-de-bebe/' | relative_url }}">Carrinhos</a>
+      <a class="so-largo" href="{{ '/guias/bebe-conforto/' | relative_url }}">Bebê conforto</a>
+      <a class="so-estreito" href="{{ '/#guias' | relative_url }}">Guias</a>
+      <a href="{{ '/como-comparamos/' | relative_url }}">Como comparamos</a>
+    </nav>
+  </div>
 </header>
-<main>
+<main id="conteudo">
 {{ content }}
 </main>
 <footer class="rodape">
-  <p>O Enxoval Sem Erro recebe uma comissão quando você compra pelos links do site. Isso não muda o preço para você nem a ordem dos produtos.</p>
-  <p>Preços e disponibilidade mudam. Confira sempre no anúncio antes de comprar.</p>
+  <div class="wrap rodape-in">
+    <div>
+      <a class="marca" href="{{ '/' | relative_url }}">{% include logo.svg %}<span>Enxoval <b>Sem Erro</b></span></a>
+      <p>O Enxoval Sem Erro recebe uma comissão quando você compra pelos links do site. Isso não muda o preço para você nem a ordem dos produtos.</p>
+      <p>Preços e disponibilidade mudam. Confira sempre no anúncio antes de comprar.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <p class="rodape-titulo">Guias</p>
+      <a href="{{ '/guias/cadeirinha-de-carro/' | relative_url }}">Cadeirinha de carro</a>
+      <a href="{{ '/guias/carrinho-de-bebe/' | relative_url }}">Carrinho de bebê</a>
+      <a href="{{ '/guias/bebe-conforto/' | relative_url }}">Bebê conforto</a>
+      <a href="{{ '/como-comparamos/' | relative_url }}">Como comparamos</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>
