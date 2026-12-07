@@ -1,0 +1,18 @@
+title: Enxoval Sem Erro
+description: Guias que comparam cadeirinhas, carrinhos e bebês conforto com dados de segurança, especificações e preços, para você comprar o enxoval do bebê sem erro.
+lang: pt-BR
+url: https://lucasmangay.github.io
+baseurl: /enxoval-sem-erro
+permalink: pretty
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: guias
+    values:
+      layout: guia
+  - scope:
+      path: ""
+    values:
+      layout: default
